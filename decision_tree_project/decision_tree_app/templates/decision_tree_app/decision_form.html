@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Decision Form</title>
+</head>
+<body>
+    <h2>Departman Seçimi Formu</h2>
+    <form action="{% url 'make_decision' %}" method="post">
+        {% csrf_token %}
+        <label for="muhasebe">Muhasebe Bilgisi (1: Evet, 0: Hayır): </label>
+        <input type="number" name="muhasebe" required><br>
+        <label for="yazilim">Yazılım Bilgisi (1: Evet, 0: Hayır): </label>
+        <input type="number" name="yazilim" required><br>
+        <label for="grafik_tasarim">Grafik Tasarım Bilgisi (1: Evet, 0: Hayır): </label>
+        <input type="number" name="grafik_tasarim" required><br>
+        <input type="submit" value="Öneri Yap">
+    </form>
+</body>
+</html>

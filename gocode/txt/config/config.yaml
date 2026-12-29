@@ -1,0 +1,13 @@
+User: SevvalBugda
+Database: YSDatabase
+Password:
+Port: 5432
+Server: 127.0.0.1
+Settings:
+  - SSLForce # SSL_Force, Go dilinin hazır bir özelliği değildir. Biz uygulamamızda bu isimle bir ayar tanımlıyoruz ve ona anlamını bizim kodumuz veriyor.
+  - SettingX
+  - SettingY
+PostgreSQL: #config.go dosyasında tanımlanmadığı için görüntüleyemiyoruz.
+  - 5432
+  - postgres
+  - userXxx

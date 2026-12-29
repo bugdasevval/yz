@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>başlık</title>
+    </head>
+    <body>
+        <h1>Bu bir index sayfası</h1>
+        {{if .Username}}
+
+        <h4>Username: {{.Username}}</h4>
+        <h4>Firstname: {{.Firstname}}</h4>
+        <h4>Lastname: {{.Lastname}}</h4>
+
+        {{ else }}
+
+            <h3><a href="/signup">Please Signup </a></h3>
+
+        {{ end }}
+        <br>
+        <h5>Powered by Go: Go to <a href="/xyz">XYZ</a></h5>
+        
+    </body>
+</html>

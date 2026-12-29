@@ -1,0 +1,30 @@
+[
+    {
+        "ID": 1,
+        "UserName": "sevval bugda",
+        "FirstName": "sevval",
+        "LastName": "bugda",
+        "Interest": "python",
+        "Profile": "https://www.abc.com/sevvalbugda"
+
+    },
+     {
+        "ID": 2,
+        "UserName": "al da",
+        "FirstName": "sal",
+        "LastName": "da",
+        "Interest": "c++",
+        "Profile": "https://www.abc.com/salda"
+
+    },
+    {
+        "ID": 3,
+        "UserName": "ali nisan",
+        "FirstName": "ali",
+        "LastName": "nisan",
+        "Interest": "sql",
+        "Profile": "https://www.abc.com/alinisan"
+
+    }
+
+]

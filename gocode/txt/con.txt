@@ -1,0 +1,22 @@
+//Konfigürasyon Dosyaları
+/* 
+    Konfigürasyon Yöntemleri
+       -Ortam Değişkenleri
+
+      Konfigürasyon Dosyaları
+
+      .txt
+      .env
+      .ini
+      .json
+      .cfg
+      .xml
+      .yaml
+      .toml
+      .boml
+
+
+    DB_CONNECTION=mysql
+    DB_HOST=localhost
+
+*/
